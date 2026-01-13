@@ -4,7 +4,7 @@ from selenium.webdriver import Firefox
 
 @given(u'User is on Registration Page')
 def step_imp(context):
-    context.driver=Firefox()
+    # context.driver=Firefox()
     context.driver.get('https://www.facebook.com/r.php')
     context.driver.maximize_window()
 
